@@ -85,8 +85,12 @@
     border-radius:var(--radius);
     padding:22px 26px;
     box-shadow:var(--shadow);
-    margin-bottom:44px;
     transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .report-links{
+    display:grid;
+    gap:22px;
+    margin-bottom:44px;
   }
   .report-link:hover, .report-link:focus-visible{
     transform:translate(-3px,-3px);
@@ -267,15 +271,27 @@
 </div>
 
 <main>
-  <a class="report-link" href="report1.html">
-    <span class="r-mark">R1</span>
-    <span class="r-text">
-      <span class="r-label">report</span>
-      <span class="r-title">プレーしたゲームの感想</span>
-      <span class="r-desc">実際に遊んだボードゲームの感想をまとめたページです。</span>
-    </span>
-    <span class="r-arrow" aria-hidden="true">→</span>
-  </a>
+  <div class="report-links">
+    <a class="report-link" href="report1.html">
+      <span class="r-mark">R1</span>
+      <span class="r-text">
+        <span class="r-label">report</span>
+        <span class="r-title">プレーしたゲームの感想</span>
+        <span class="r-desc">実際に遊んだボードゲームの感想をまとめたページです。</span>
+      </span>
+      <span class="r-arrow" aria-hidden="true">→</span>
+    </a>
+
+    <a class="report-link" href="report2.html">
+      <span class="r-mark">R2</span>
+      <span class="r-text">
+        <span class="r-label">report</span>
+        <span class="r-title">プレーしたカードゲームの感想</span>
+        <span class="r-desc">実際に遊んだカードゲームの感想をまとめたページです。</span>
+      </span>
+      <span class="r-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
 
   <div class="filters">
     <button class="active" data-filter="all">すべて</button>
